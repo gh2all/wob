@@ -1,0 +1,35 @@
+<!doctype html>
+<html>
+  <head>
+  	<link rel="stylesheet" href="style.css">
+  <title>Game House 9.00-->1400 Goldhen</title>
+  <h1>Game House 9.00-->1400 Goldhen</h1>
+    <style>
+      html,
+      body {
+        height: 100%;
+        margin: 0;
+      }
+      #console {
+        width: 100%;
+        height: 100%;
+        margin: 0;
+        padding: 20px;
+        font-size: 12px;
+        overflow: auto;
+        box-sizing: border-box;
+        font-family: 'Lucida Console', 'Courier New', 'Menlo';
+      }
+    </style>
+    <script src="src/main.js" defer></script>
+   <script>
+        if (window.applicationCache.status=='0')
+        {
+          window.location.replace("cache.html");
+        }
+        </script>
+  </head>
+  <body>
+    <pre id="console"></pre>
+  </body>
+</html>
