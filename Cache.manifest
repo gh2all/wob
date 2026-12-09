@@ -3,7 +3,6 @@ CACHE MANIFEST
 
 CACHE:
 index.html
-style.css
 img.jpg
 src/main.js
 src/misc.js
